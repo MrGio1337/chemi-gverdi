@@ -1,0 +1,21 @@
+gogib@Otos-PC UCRT64 ~/OneDrive/Desktop/chemi-gverdi (main)
+$ git log --online
+fatal: unrecognized argument: --online
+
+gogib@Otos-PC UCRT64 ~/OneDrive/Desktop/chemi-gverdi (main)
+$ git log -oneline
+fatal: unrecognized argument: -oneline
+
+gogib@Otos-PC UCRT64 ~/OneDrive/Desktop/chemi-gverdi (main)
+$ git log --oneline
+49eca56 (HEAD -> main) satesto 2
+22ca491 (origin/main, origin/HEAD) fix try 1
+c5c5af6 shevcvale README kompiuteridan
+98ffc12 Add 'githubidan' to README
+97606ac Add initial README with project
+aa7c12d mogvarda
+184ca40 mesame
+2b6a692 (feri) meore
+338689b pirveli
+131f42a davawere
+c5a8b63 rame teqsti
